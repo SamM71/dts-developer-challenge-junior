@@ -40,5 +40,16 @@ describe('Task', ()=> {
       expect(result).toHaveProperty('status')
       expect(result).toHaveProperty('date_due')
     })
+    
+    it('should throw an error on db query error', async () => {
+      jest.spyOn(client, 'query').mockRejectedValue(new Error())
+
+      try {
+        await Task.create({})
+      } catch (error) {
+        expect(error).toBeTruthy()
+        expect(error.message).toBe('Unable to create task.')
+      }
+    })
   })
 })
