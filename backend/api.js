@@ -1,6 +1,8 @@
 const express = require('express');
 const cors = require('cors');
 
+const taskRouter = require('./routers/task');
+
 const api = express();
 
 api.use(cors());
@@ -12,5 +14,7 @@ api.get("/", (req, res) => {
         description: "Add tasks to database"
     })
 })
+
+api.use("/tasks", taskRouter);
 
 module.exports = api;

@@ -1,4 +1,4 @@
-const Task = require('../models/tasks');
+const Task = require('../models/task');
 
 async function createTask (req, res) {
   try {
