@@ -40,19 +40,14 @@ bIIr+g==
 };
 
 const client = new pg.Client(config);
-client.connect(function (err) {
-    if (err)
-        throw err;
-    client.query("SELECT VERSION()", [], function (err, result) {
-        if (err)
-            throw err;
 
-        console.log(result.rows[0].version);
-        client.end(function (err) {
-            if (err)
-                throw err;
-        });
-    });
+client.connect(function (err) {
+    if (err) {
+        console.error('Failed to connect to database:', err.message || err);
+        // Let the process continue so the app can handle retries or show a useful error.
+        return;
+    }
+    console.log('Database client connected');
 });
 
 module.exports = client;
