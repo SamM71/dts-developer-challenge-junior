@@ -1,6 +1,6 @@
 const Task = require('../models/tasks');
 
-async function create (req, res) {
+async function createTask (req, res) {
   try {
     const task = await Task.create(req.body);
     res.status(201).json({ task });
@@ -10,5 +10,5 @@ async function create (req, res) {
 }
 
 module.exports = {
-  create
+  createTask
 };
