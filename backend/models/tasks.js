@@ -13,7 +13,7 @@ class Task {
     const response = await Client.query(
       `INSERT INTO tasks (task_name, task_description, task_status, date_due)
        VALUES ($1, $2, $3, $4)
-       RETURNING *`,
+       RETURNING *;`,
       [task_name, task_description, task_status, date_due]
     );
     return new Task(response.rows[0]);
