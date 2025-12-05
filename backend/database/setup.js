@@ -10,3 +10,5 @@ const sql = fs.readFileSync(sqlPath).toString();
 Client.query(sql)
     .then(data => console.log("Set-up complete."))
     .catch(error => console.log(error));
+
+Client.end();

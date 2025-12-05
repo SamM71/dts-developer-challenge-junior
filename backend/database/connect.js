@@ -4,7 +4,7 @@ const url = require('url');
 
 const config = {
     user: "avnadmin",
-    password: "AVNS_ZlYzqiMZyfoUciOPd-u",
+    password: process.env.PASSWORD,
     host: "pg-8799adc-dts-challenge.f.aivencloud.com",
     port: 14960,
     database: "defaultdb",
