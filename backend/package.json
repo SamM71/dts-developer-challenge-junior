@@ -4,8 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "jest --watchAll",
+    "start": "node index.js",
     "dev": "nodemon -L index.js",
+    "test": "jest --watchAll",
     "setup-db": "node ./database/setup.js"
   },
   "keywords": [],
