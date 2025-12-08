@@ -1,6 +1,22 @@
 document.addEventListener('DOMContentLoaded', function() {
     const taskForm = document.getElementById('taskForm');
 
+    // Function to display task details
+    function displayTaskDetails(task) {
+        document.getElementById('displayTaskId').textContent = task.id || '-';
+        document.getElementById('displayTaskName').textContent = task.name || '-';
+        document.getElementById('displayTaskDesc').textContent = task.task_description || '(No description provided)';
+        document.getElementById('displayTaskStatus').textContent = task.status || '-';
+        document.getElementById('displayTaskDate').textContent = task.date_due || '-';
+    }
+
+    // Handle "Create Another Task" button
+    document.getElementById('createAnotherBtn').addEventListener('click', function() {
+        taskForm.reset();
+        taskForm.style.display = 'block';
+        document.getElementById('taskDisplay').classList.remove('show');
+    });
+
     taskForm.addEventListener('submit', async function(e) {
         e.preventDefault();
 
@@ -89,11 +105,12 @@ document.addEventListener('DOMContentLoaded', function() {
             const result = await response.json();
             console.log('Task created successfully:', result);
 
-            // Reset form
-            taskForm.reset();
+            // Display task details
+            displayTaskDetails(result.task);
 
-            // Show success message
-            alert('Task created successfully!');
+            // Hide form and show task display
+            taskForm.style.display = 'none';
+            document.getElementById('taskDisplay').classList.add('show');
         } catch (error) {
             console.error('Error creating task:', error);
             alert('Failed to create task. Please try again.');
