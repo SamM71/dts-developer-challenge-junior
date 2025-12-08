@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
+    background-color: whitesmoke;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -24,7 +24,7 @@ body {
 }
 
 h1 {
-    color: #333;
+    color: darkslategray;
     margin-bottom: 30px;
     text-align: center;
 }
@@ -36,7 +36,7 @@ h1 {
 label {
     display: block;
     margin-bottom: 8px;
-    color: #555;
+    color: dimgray;
     font-weight: bold;
     font-size: 14px;
 }
@@ -47,7 +47,7 @@ textarea,
 select {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ddd;
+    border: 1px solid lightgray;
     border-radius: 4px;
     font-size: 14px;
     font-family: Arial, sans-serif;
@@ -64,14 +64,14 @@ input[type="date"]:focus,
 textarea:focus,
 select:focus {
     outline: none;
-    border-color: #4CAF50;
-    box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+    border-color: forestgreen;
+    box-shadow: 0 0 5px rgba(34, 139, 34, 0.3);
 }
 
 button {
     width: 100%;
     padding: 12px;
-    background-color: #4CAF50;
+    background-color: forestgreen;
     color: white;
     border: none;
     border-radius: 4px;
@@ -82,18 +82,18 @@ button {
 }
 
 button:hover {
-    background-color: #45a049;
+    background-color: darkgreen;
 }
 
 button:active {
-    background-color: #3d8b40;
+    background-color: seagreen;
 }
 
 #taskDisplay {
     display: none;
     margin-top: 30px;
     padding-top: 30px;
-    border-top: 2px solid #e0e0e0;
+    border-top: 2px solid gainsboro;
 }
 
 #taskDisplay.show {
@@ -101,23 +101,23 @@ button:active {
 }
 
 .success-message {
-    background-color: #d4edda;
-    color: #155724;
+    background-color: honeydew;
+    color: darkgreen;
     padding: 12px 16px;
     border-radius: 4px;
     margin-bottom: 20px;
-    border-left: 4px solid #28a745;
+    border-left: 4px solid forestgreen;
 }
 
 .task-details {
-    background-color: #f9f9f9;
+    background-color: ghostwhite;
     padding: 20px;
     border-radius: 4px;
-    border: 1px solid #ddd;
+    border: 1px solid lightgray;
 }
 
 .task-details h2 {
-    color: #333;
+    color: darkslategray;
     margin-top: 0;
     margin-bottom: 15px;
     font-size: 18px;
@@ -128,7 +128,7 @@ button:active {
     display: flex;
     justify-content: space-between;
     padding-bottom: 10px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid whitesmoke;
 }
 
 .detail-row:last-child {
@@ -137,20 +137,20 @@ button:active {
 
 .detail-label {
     font-weight: bold;
-    color: #555;
+    color: dimgray;
     min-width: 120px;
 }
 
 .detail-value {
-    color: #333;
+    color: darkslategray;
     word-break: break-word;
 }
 
 #createAnotherBtn {
     margin-top: 15px;
-    background-color: #007bff;
+    background-color: royalblue;
 }
 
 #createAnotherBtn:hover {
-    background-color: #0056b3;
+    background-color: darkblue;
 }
